@@ -26,6 +26,7 @@ from typing import Any, Callable
 log = logging.getLogger("monitor_ia")
 
 IS_WINDOWS = sys.platform == "win32"
+APP_VERSAO = "v0.1.0-beta.1"
 
 # ----------------------------------------------------------------------------
 # Pastas e configuração
@@ -1324,6 +1325,7 @@ def salvar_diagnostico(servicos: list[Servico]) -> Path:
         return o
 
     out = {
+        "versao": APP_VERSAO,
         "gerado": agora().isoformat(),
         "servicos": [{"nome": s.nome, "erro": s.erro, "info": s.info, "bruto": limpar(s.bruto)} for s in servicos],
     }

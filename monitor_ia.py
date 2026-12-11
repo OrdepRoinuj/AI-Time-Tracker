@@ -45,6 +45,7 @@ FONTE = "Segoe UI"
 # ---- identidade ----------------------------------------------------------------
 APP_NOME = "AI Time Tracker"
 APP_AUTOR = "by OrdepRoinuj"
+APP_VERSAO = N.APP_VERSAO
 APP_POWERED = "powered by Gemi & Gravi"
 ROTULO_TEMPO = {"Antigravity": "Antigravity IDE"}
 RECURSOS = Path(__file__).resolve().parent / "recursos"
@@ -163,6 +164,7 @@ class App:
         titulos.pack(side="left", anchor="center")
         tk.Label(titulos, text=APP_NOME, bg=BG, fg=TXT, font=(FONTE, 17, "bold"), anchor="w").pack(fill="x")
         tk.Label(titulos, text=APP_AUTOR, bg=BG, fg=VERMELHO, font=(FONTE, 9, "italic"), anchor="w").pack(fill="x")
+        tk.Label(titulos, text=APP_VERSAO, bg=BG, fg=SUB, font=(FONTE, 8), anchor="w").pack(fill="x")
         botoes = tk.Frame(topo, bg=BG)
         botoes.pack(side="right", anchor="center")
         ttk.Button(botoes, text="⚙ Configurações", command=self.abrir_config).pack(side="right")
@@ -704,6 +706,7 @@ def main() -> None:
             ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("OrdModding.AITimeTracker")
         except Exception:  # noqa: BLE001
             pass
+    log.info("Iniciando %s %s", APP_NOME, APP_VERSAO)
     try:
         App().rodar()
     except Exception:

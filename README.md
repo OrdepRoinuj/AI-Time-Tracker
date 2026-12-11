@@ -25,29 +25,28 @@
 
 > *by OrdepRoinuj · powered by Gemi & Gravi*
 
-Aplicativo leve para a bandeja do Windows (próximo ao relógio) que reúne em um único painel os limites de uso e o tempo ativo nas principais plataformas de IA.
+A lightweight Windows system tray application (located near the clock) that consolidates usage limits and active time across major AI platforms into a single dashboard.
 
-## Recursos
+## Features
 
-- **Claude (app / web / Claude Code):** acompanha as janelas de 5 horas e semanal via cookie `sessionKey` (criptografado localmente com DPAPI do Windows) ou automaticamente pelo login do **Claude Code**.
-- **Antigravity IDE:** detecta o servidor local (`127.0.0.1`) via `psutil` e exibe a cota de cada grupo de modelos (janelas de 5h e semanal).
-- **Gemini (app / web):** lê os limites de 5 horas e semanal por meio da extensão incluída para Chrome/Edge.
-- **ChatGPT / Codex:** lê os limites do plano (5h, semanal ou mensal) automaticamente pelo login do **Codex** (`~/.codex/auth.json`) ou pela extensão do navegador como alternativa.
-- **Tempo de uso (janela ativa):** contabiliza os minutos em Claude, ChatGPT, Gemini e Antigravity hoje e nos últimos 7 dias — apenas com a janela em primeiro plano e sem ociosidade acima de 5 minutos.
-- **Recomendação inteligente:** indica onde há mais cota livre para usar Claude e Gemini agora e quando o ChatGPT/Codex será liberado.
-- **Notificações e ícone dinâmico:** anel na bandeja indica a disponibilidade de Claude (verde > 50%, amarelo até 50%, vermelho até 20%) e envia avisos configuráveis quando um limite está acabando ou é liberado.
+- **Claude (app / web / Claude Code):** Tracks 5-hour and weekly usage windows via a `sessionKey` cookie (encrypted locally using Windows DPAPI) or automatically through your **Claude Code** login.
+- **Antigravity IDE:** Detects the local server (`127.0.0.1`) using `psutil` and displays the quota for each model group (5-hour and weekly windows).
+- **Gemini (app / web):** Reads 5-hour and weekly usage limits via the included Chrome/Edge browser extension.
+- **ChatGPT / Codex:** Automatically reads plan limits (5-hour, weekly, or monthly) via your **Codex** login (`~/.codex/auth.json`) or, alternatively, through the browser extension.
+- **Usage Time (active window):** Tracks the time spent (in minutes) on Claude, ChatGPT, Gemini, and Antigravity—both for today and the last 7 days—counting only when the application is in the foreground and excluding periods of inactivity exceeding 5 minutes.
+- **Smart Recommendations:** Suggests where you have the most remaining quota for Claude and Gemini, and indicates when your ChatGPT/Codex access will be reset.
+- **Notifications & Dynamic Icon:** A ring around the tray icon indicates Claude’s availability (green: >50%, yellow: up to 50%, red: up to 20%). The app also sends configurable alerts when a limit is nearing exhaustion or has been reset.
 
 ---
 
-## Pré-requisitos
+## Prerequisites
 
 - **Windows 10/11**
-- **Python 3.10 ou superior** ([python.org/downloads](https://www.python.org/downloads/)) — marque **"Add python.exe to PATH"** durante a instalação.
-- **Google Chrome** ou **Microsoft Edge** (para leitura de Gemini e, opcionalmente, ChatGPT).
+- **Python 3.10 or higher** ([python.org/downloads](https://www.python.org/downloads/)) — ensure you check the **"Add python.exe to PATH"** option during installation. - **Google Chrome** or **Microsoft Edge** (for reading Gemini and, optionally, ChatGPT).
 
 ---
 
-## Instalação e Execução
+## Installation and Execution
 
 1. Clone ou baixe este repositório em uma pasta fixa (ex.: `C:\Users\SeuNome\MonitorIA`):
    ```powershell
