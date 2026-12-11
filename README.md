@@ -4,7 +4,7 @@
 
 # AI Time Tracker
 
-**Painel leve na bandeja do Windows para monitorar limites de cota e tempo ativo nas principais IAs.**
+**Lightweight Windows system tray panel for monitoring quota limits and active usage time across major AI platforms.**
 
 *by **OrdepRoinuj** · powered by **Gemi & Gravi***
 
