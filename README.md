@@ -1,3 +1,26 @@
+<div align="center">
+
+<img src="recursos/logo_256.png" alt="AI Time Tracker Logo" width="140" />
+
+# AI Time Tracker
+
+**Painel leve na bandeja do Windows para monitorar limites de cota e tempo ativo nas principais IAs.**
+
+*by **OrdepRoinuj** · powered by **Gemi & Gravi***
+
+[![Plataforma](https://img.shields.io/badge/Windows-10%20%7C%2011-26262c?style=for-the-badge&logo=windows11&logoColor=ececf1)](#pré-requisitos)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-4caf50?style=for-the-badge&logo=python&logoColor=white)](#pré-requisitos)
+[![Extensão](https://img.shields.io/badge/Chrome%20%7C%20Edge-Manifest%20V3-e05252?style=for-the-badge&logo=googlechrome&logoColor=white)](#extensão-do-navegador-gemini-e-chatgpt)
+[![Privacidade](https://img.shields.io/badge/100%25%20Local-DPAPI-e0b341?style=for-the-badge&logo=shield&logoColor=1b1b1f)](#privacidade-e-aviso-importante)
+
+[Recursos](#recursos) · [Instalação](#instalação-e-execução) · [Configuração](#configuração-por-serviço) · [Diagnóstico](#diagnóstico-e-solução-de-problemas)
+
+</div>
+
+---
+
+
+
 # AI Time Tracker (MonitorIA)
 
 > *by OrdepRoinuj · powered by Gemi & Gravi*
