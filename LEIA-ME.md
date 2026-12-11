@@ -1,4 +1,4 @@
-div align="center">
+<div align="center">
 
 <img src="recursos/logo_256.png" alt="AI Time Tracker Logo" width="140" />
 
