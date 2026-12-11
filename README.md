@@ -53,3 +53,14 @@ Aplicativo leve para a bandeja do Windows (próximo ao relógio) que reúne em u
    ```powershell
    git clone [https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git](https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git)
    cd SEU_REPOSITORIO
+
+   ---
+
+<div align="center">
+
+<img src="recursos/icone_32.png" alt="Ícone AI Time Tracker" width="24" />
+
+**AI Time Tracker (MonitorIA)** · desenvolvido por **OrdepRoinuj** *(ORD Modding)*
+<sub>powered by Gemi & Gravi · 100% local no seu PC</sub>
+
+</div>
