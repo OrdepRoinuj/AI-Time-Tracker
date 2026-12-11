@@ -1,0 +1,27 @@
+# Python / ambiente virtual
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Logs, temporários e dumps locais (camada extra de segurança)
+*.log
+*.log.*
+*.tmp
+.env
+config.json
+diagnostico.json
+tempo_uso.json
+gemini.json
+chatgpt.json
+
+# Arquivos de sistema / IDEs
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

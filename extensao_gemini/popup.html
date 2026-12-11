@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px "Segoe UI", sans-serif; background: #1b1b1f; color: #ececf1; width: 280px; margin: 0; padding: 14px; }
+  h1 { font-size: 14px; margin: 0 0 10px; }
+  h2 { font-size: 12px; margin: 12px 0 2px; color: #ececf1; }
+  .linha { display: flex; justify-content: space-between; margin: 6px 0; }
+  .sub { color: #9a9aa6; font-size: 11px; }
+  .erro { color: #e0b341; margin: 8px 0; }
+  button { background: #33333b; color: #ececf1; border: 1px solid #44444d; border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+  button:hover { background: #3d3d46; }
+  label { display: block; margin-top: 12px; color: #9a9aa6; font-size: 11px; }
+  select { background: #26262c; color: #ececf1; border: 1px solid #44444d; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <h1>Limites de uso</h1>
+  <div id="conteudo" class="sub">Ainda sem leitura.</div>
+  <div style="margin-top:12px; display:flex; gap:6px">
+    <button id="ler">Ler agora</button>
+  </div>
+  <label><input type="checkbox" id="gemini"> Ler Gemini</label>
+  <label style="margin-top:4px"><input type="checkbox" id="chatgpt"> Ler ChatGPT</label>
+  <label style="margin-top:4px"><input type="checkbox" id="janelaReserva"> Se falhar em segundo plano, usar janela minimizada</label>
+  <label>Ler a cada
+    <select id="intervalo">
+      <option value="5">5 min</option><option value="10">10 min</option>
+      <option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option>
+    </select>
+  </label>
+  <script src="popup.js"></script>
+</body>
+</html>
